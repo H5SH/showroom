@@ -1,0 +1,410 @@
+{
+  "showroom": {
+    "name": "AutoElite Motors",
+    "tagline": "Drive What You Deserve",
+    "established": "2008",
+    "description": "Lahore's most trusted multi-brand showroom — Japanese, Korean, and European cars, all under one roof. New, used, and imported.",
+    "logo": "/images/logo.png",
+    "phone": "+92 42 111 AUTO 00",
+    "whatsapp": "+92 300 1234567",
+    "email": "info@autoelite.pk",
+    "address": "Plot 14, MM Alam Road, Gulberg III, Lahore",
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3401.23456789!2d74.3456789!3d31.5123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDMwJzQ0LjQiTiA3NMKwMjAnNDQuNCJF!5e0!3m2!1sen!2spk!4v1620000000000!5m2!1sen!2spk",
+    "showroomHours": [
+      { "day": "Monday – Saturday", "hours": "10:00 AM – 8:00 PM", "isOpen": true },
+      { "day": "Sunday", "hours": "12:00 PM – 6:00 PM", "isOpen": true },
+      { "day": "Public Holidays", "hours": "By Appointment", "isOpen": true }
+    ],
+    "socialLinks": {
+      "facebook": "#",
+      "instagram": "#",
+      "youtube": "#",
+      "tiktok": "#"
+    },
+    "badges": [
+      "16+ Years in Business",
+      "500+ Cars Sold",
+      "Verified Dealer",
+      "Bank Financing Available",
+      "Inspection Report on Every Car",
+      "Overseas Purchase Supported"
+    ],
+    "financingPartners": [
+      "MCB Bank",
+      "HBL",
+      "Meezan Bank",
+      "Bank Alfalah",
+      "Faysal Bank"
+    ]
+  },
+
+  "homepage": {
+    "heroVariant": "spotlight",
+    "heroSubVariant": "spotlight-single",
+
+    "heroCTA": {
+      "primary": { "text": "Browse Inventory", "link": "/inventory" },
+      "secondary": { "text": "Book a Test Drive", "link": "/contact" }
+    },
+
+    "spotlightCar": {
+      "id": "lc-300-2024",
+      "name": "Toyota Land Cruiser",
+      "variant": "GX-R V8 2024",
+      "tagline": "The Legend. Now Available.",
+      "image": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "sideImage": "https://images.unsplash.com/photo-1580273916580-d485790246b8?q=80&w=627&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "price": "PKR 2.85 Crore",
+      "condition": "Imported",
+      "badge": "Just Arrived",
+      "specs": [
+        { "label": "Engine", "value": "4.0L V8" },
+        { "label": "0–100 km/h", "value": "8.1 sec" },
+        { "label": "Power", "value": "270 hp" },
+        { "label": "Transmission", "value": "8-Speed Auto" }
+      ]
+    },
+
+    "carouselSlides": [
+      {
+        "carName": "Toyota Land Cruiser GX-R",
+        "image": "https://picsum.photos/seed/lc/1920/1080",
+        "tagline": "The Legend. Now Available.",
+        "price": "PKR 2.85 Crore",
+        "badge": "Just Arrived",
+        "condition": "Imported",
+        "accentStat": { "value": "V8", "label": "Engine" }
+      },
+      {
+        "carName": "Honda Civic RS Turbo",
+        "image": "https://picsum.photos/seed/civic/1920/1080",
+        "tagline": "Sport Without Compromise.",
+        "price": "PKR 85 Lac",
+        "badge": "Hot Deal",
+        "condition": "Local",
+        "accentStat": { "value": "174", "label": "Horsepower" }
+      },
+      {
+        "carName": "Toyota Fortuner Legender",
+        "image": "https://picsum.photos/seed/fortuner/1920/1080",
+        "tagline": "Command Every Road.",
+        "price": "PKR 1.35 Crore",
+        "badge": "1 Left",
+        "condition": "Imported",
+        "accentStat": { "value": "2.8L", "label": "Diesel" }
+      }
+    ],
+
+    "introContent": {
+      "heading": "Not Just a Showroom. A Standard.",
+      "subheading": "Every car inspected. Every deal transparent. Every buyer satisfied.",
+      "body": "Since 2008, AutoElite Motors has been Lahore's most trusted name in multi-brand cars. We don't just sell cars — we match people with the right machine for their life. Every vehicle comes with a full inspection report, clear pricing, and zero hidden charges.",
+      "image": "https://picsum.photos/seed/showroom/1200/800",
+      "stats": [
+        { "value": "500+", "label": "Cars Sold" },
+        { "value": "16", "label": "Years Operating" },
+        { "value": "5", "label": "Financing Banks" },
+        { "value": "4.9", "label": "Google Rating" }
+      ]
+    },
+
+    "featuredCars": [
+      {
+        "id": "lc-2024",
+        "name": "Toyota Land Cruiser",
+        "variant": "GX-R V8",
+        "year": 2024,
+        "condition": "Imported",
+        "mileage": "0 km",
+        "color": "Pearl White",
+        "price": "PKR 2.85 Crore",
+        "badge": "Just Arrived",
+        "badgeColor": "accent",
+        "image": "https://picsum.photos/seed/car-lc/800/600",
+        "specs": [
+          { "label": "Engine", "value": "4.0L V8" },
+          { "label": "Power", "value": "270 hp" },
+          { "label": "Trans.", "value": "8-Speed" }
+        ],
+        "isAvailable": true,
+        "isFeatured": true
+      },
+      {
+        "id": "civic-rs",
+        "name": "Honda Civic",
+        "variant": "RS Turbo",
+        "year": 2024,
+        "condition": "Local",
+        "mileage": "0 km",
+        "color": "Sonic Grey",
+        "price": "PKR 85 Lac",
+        "badge": "Hot Deal",
+        "badgeColor": "accent",
+        "image": "https://picsum.photos/seed/car-civic/800/600",
+        "specs": [
+          { "label": "Engine", "value": "1.5L Turbo" },
+          { "label": "Power", "value": "174 hp" },
+          { "label": "Trans.", "value": "CVT" }
+        ],
+        "isAvailable": true,
+        "isFeatured": true
+      },
+      {
+        "id": "fortuner-legender",
+        "name": "Toyota Fortuner",
+        "variant": "Legender",
+        "year": 2024,
+        "condition": "Imported",
+        "mileage": "12,000 km",
+        "color": "Attitude Black",
+        "price": "PKR 1.35 Crore",
+        "badge": "1 Left",
+        "badgeColor": "accent",
+        "image": "https://picsum.photos/seed/car-fortuner/800/600",
+        "specs": [
+          { "label": "Engine", "value": "2.8L Diesel" },
+          { "label": "Power", "value": "204 hp" },
+          { "label": "Drive", "value": "4WD" }
+        ],
+        "isAvailable": true,
+        "isFeatured": true
+      },
+      {
+        "id": "prado-txl",
+        "name": "Toyota Prado",
+        "variant": "TXL 2.7",
+        "year": 2023,
+        "condition": "Imported",
+        "mileage": "28,000 km",
+        "color": "Glacier White",
+        "price": "PKR 1.65 Crore",
+        "badge": "Inspection Done",
+        "badgeColor": "surface",
+        "image": "https://picsum.photos/seed/car-prado/800/600",
+        "specs": [
+          { "label": "Engine", "value": "2.7L Petrol" },
+          { "label": "Power", "value": "163 hp" },
+          { "label": "Drive", "value": "4WD" }
+        ],
+        "isAvailable": true,
+        "isFeatured": false
+      },
+      {
+        "id": "yaris-ativ",
+        "name": "Toyota Yaris",
+        "variant": "ATIV CVT",
+        "year": 2024,
+        "condition": "Local",
+        "mileage": "0 km",
+        "color": "Eclectic Blue",
+        "price": "PKR 42 Lac",
+        "badge": "Bank Finance Available",
+        "badgeColor": "surface",
+        "image": "https://picsum.photos/seed/car-yaris/800/600",
+        "specs": [
+          { "label": "Engine", "value": "1.3L" },
+          { "label": "Power", "value": "98 hp" },
+          { "label": "Trans.", "value": "CVT" }
+        ],
+        "isAvailable": true,
+        "isFeatured": false
+      },
+      {
+        "id": "corolla-altis",
+        "name": "Toyota Corolla",
+        "variant": "Altis X Grande",
+        "year": 2024,
+        "condition": "Local",
+        "mileage": "0 km",
+        "color": "Platinum White",
+        "price": "PKR 68 Lac",
+        "badge": "Most Popular",
+        "badgeColor": "accent",
+        "image": "https://picsum.photos/seed/car-corolla/800/600",
+        "specs": [
+          { "label": "Engine", "value": "1.8L" },
+          { "label": "Power", "value": "138 hp" },
+          { "label": "Trans.", "value": "CVT" }
+        ],
+        "isAvailable": true,
+        "isFeatured": false
+      }
+    ],
+
+    "statsBar": [
+      { "value": "500+", "label": "Cars Sold", "icon": "🚗" },
+      { "value": "16", "label": "Years Experience", "icon": "📅" },
+      { "value": "5", "label": "Bank Partners", "icon": "🏦" },
+      { "value": "4.9★", "label": "Google Rating", "icon": "⭐" }
+    ],
+
+    "whyUsPoints": [
+      {
+        "icon": "🔍",
+        "title": "Full Inspection Report",
+        "description": "Every car — new or used — comes with a detailed inspection report. No surprises after purchase."
+      },
+      {
+        "icon": "💳",
+        "title": "Bank Financing Made Easy",
+        "description": "We work with 5 major banks. Approved in 48 hours. Islamic financing options available."
+      },
+      {
+        "icon": "📄",
+        "title": "Clear Pricing. Zero Hidden Charges.",
+        "description": "The price you see is the price you pay. Transfer, registration, and insurance costs explained upfront."
+      },
+      {
+        "icon": "🌍",
+        "title": "Overseas Buyer Friendly",
+        "description": "Buying from the UK, UAE, or US? We handle everything. Video walkthroughs, WhatsApp updates, secure payment."
+      }
+    ]
+  },
+
+  "inventory": {
+    "filterOptions": {
+      "brands": ["Toyota", "Honda", "Suzuki", "Hyundai", "KIA", "Audi", "BMW"],
+      "conditions": ["New", "Used", "Imported"],
+      "priceRanges": [
+        { "label": "Under 50 Lac", "min": 0, "max": 5000000 },
+        { "label": "50 Lac – 1 Crore", "min": 5000000, "max": 10000000 },
+        { "label": "1 Crore – 2 Crore", "min": 10000000, "max": 20000000 },
+        { "label": "Above 2 Crore", "min": 20000000, "max": 999999999 }
+      ],
+      "transmissions": ["Automatic", "Manual", "CVT"],
+      "bodyTypes": ["Sedan", "SUV", "Hatchback", "Crossover", "Pickup"]
+    }
+  },
+
+  "services": [
+    {
+      "id": "buying",
+      "title": "Buy a Car",
+      "icon": "🚗",
+      "image": "https://picsum.photos/seed/service-buying/1200/800",
+      "description": "Browse our full inventory of new, used, and imported cars. Every vehicle fully inspected and documented.",
+      "steps": ["Browse Inventory Online or Visit Showroom", "Request Full Inspection Report", "Arrange Test Drive", "Choose Financing or Cash", "Transfer & Registration Handled by Us", "Drive Home"]
+    },
+    {
+      "id": "financing",
+      "title": "Bank Financing",
+      "icon": "🏦",
+      "image": "https://picsum.photos/seed/service-financing/1200/800",
+      "description": "We work with 5 major Pakistani banks. Conventional and Islamic financing. Approval in 48 hours.",
+      "steps": ["Submit Basic Documents (CNIC, Salary Slip, Bank Statement)", "Bank Pre-Approval in 48 Hours", "Choose Car from Inventory", "Sign Financing Agreement", "Drive Away with Your Car"],
+      "partners": ["MCB Bank", "HBL", "Meezan Bank", "Bank Alfalah", "Faysal Bank"]
+    },
+    {
+      "id": "sell",
+      "title": "Sell Your Car",
+      "icon": "💰",
+      "image": "https://picsum.photos/seed/service-sell/1200/800",
+      "description": "Get a fair market valuation for your car. We buy directly — no middlemen, no time-wasting.",
+      "steps": ["Share Car Details & Photos via WhatsApp", "Get Initial Estimate within 2 Hours", "Bring Car for Physical Inspection", "Receive Final Offer", "Get Paid Same Day — Cash or Bank Transfer"]
+    },
+    {
+      "id": "import",
+      "title": "Import on Order",
+      "icon": "✈️",
+      "image": "https://picsum.photos/seed/service-import/1200/800",
+      "description": "Want a specific model not available locally? We source it from Japan, UAE, or UK on your behalf.",
+      "steps": ["Tell Us the Exact Model, Year & Spec", "We Source from Auction or Dealer Abroad", "Full Customs & Clearance Handled", "Pre-Delivery Inspection", "Registration Completed", "Handover in Lahore"],
+      "note": "Typical import timeline: 6-10 weeks from order to delivery"
+    },
+    {
+      "id": "exchange",
+      "title": "Car Exchange",
+      "icon": "🔄",
+      "image": "https://picsum.photos/seed/service-exchange/1200/800",
+      "description": "Trade in your current car and upgrade. We handle the valuation, paperwork, and difference amount.",
+      "steps": ["Valuation of Your Current Car", "Choose Your Next Car from Inventory", "Difference Amount Settled in Cash or Finance", "Transfer of Both Vehicles Handled Simultaneously"]
+    }
+  ],
+
+  "reviews": {
+    "heading": "Real Buyers. Real Experiences.",
+    "subheading": "Over 500 cars sold. Here's what people say.",
+    "averageRating": 4.9,
+    "totalReviews": 312,
+    "items": [
+      {
+        "id": 1,
+        "name": "Asad Rehman",
+        "location": "DHA, Lahore",
+        "carPurchased": "Toyota Fortuner Legender",
+        "purchaseType": "Imported",
+        "financeUsed": false,
+        "date": "March 2025",
+        "rating": 5,
+        "text": "Excellent experience with AutoElite. The transparency regarding the import documents was refreshing. They handled the registration and transfer seamlessly. Highly recommended for anyone looking for imported SUVs.",
+        "avatar": "https://picsum.photos/seed/person1/200/200",
+        "verified": true
+      },
+      {
+        "id": 2,
+        "name": "Noman Iqbal",
+        "location": "Manchester, UK",
+        "carPurchased": "Toyota Land Cruiser GX-R",
+        "purchaseType": "Overseas Purchase",
+        "financeUsed": false,
+        "date": "February 2025",
+        "rating": 5,
+        "text": "Bought a Land Cruiser for my father in Lahore while staying in the UK. The team provided daily WhatsApp updates and a full video walkthrough. The trust they build with overseas Pakistanis is unmatched.",
+        "avatar": "https://picsum.photos/seed/person2/200/200",
+        "verified": true
+      },
+      {
+        "id": 3,
+        "name": "Hira & Bilal Chaudhry",
+        "location": "Gulberg, Lahore",
+        "carPurchased": "Honda Civic RS Turbo",
+        "purchaseType": "Local — Bank Finance",
+        "financeUsed": true,
+        "date": "April 2025",
+        "rating": 5,
+        "text": "The bank financing process was surprisingly fast. AutoElite helped us with the documentation and we got our Civic RS within 3 days. The car condition was exactly as shown in the inspection report.",
+        "avatar": "https://picsum.photos/seed/person3/200/200",
+        "verified": true
+      }
+    ]
+  },
+
+  "contact": {
+    "heading": "Let's Find Your Car",
+    "subheading": "Tell us what you're looking for. We'll make it happen.",
+    "inquiryTypes": [
+      "I want to buy a specific car",
+      "I want to sell my car",
+      "I want to import a car on order",
+      "I want to exchange my car",
+      "I want financing information",
+      "I am an overseas buyer",
+      "I want to book a test drive",
+      "General Inquiry"
+    ],
+    "testDriveNote": "Test drives available 7 days a week. Bring your CNIC. Duration: 30 minutes.",
+    "faqs": [
+      {
+        "q": "Are your imported cars customs-cleared and registered?",
+        "a": "Yes. Every imported car is fully customs-cleared with original documents before we offer it for sale. We handle Excise & Taxation registration as part of the purchase."
+      },
+      {
+        "q": "Do you provide inspection reports for used cars?",
+        "a": "Absolutely. Every used car comes with a full multi-point inspection report from our workshop. The report is shared before any commitment."
+      },
+      {
+        "q": "Can I buy a car from abroad without visiting?",
+        "a": "Yes. We do full video walkthroughs via WhatsApp or Zoom, share all documents digitally, and accept payments via international bank transfer or Roshan Digital Account. Many of our overseas clients have never seen the car physically before purchase."
+      },
+      {
+        "q": "How does bank financing work?",
+        "a": "We process financing applications with 5 banks. You submit CNIC, 3 months salary slips, and 6 months bank statement. Pre-approval typically takes 48 hours. Islamic (Murabaha) financing is available."
+      },
+      {
+        "q": "What is your exchange / trade-in process?",
+        "a": "Bring your car to our showroom for a valuation. We give a written offer same day. If you agree, we process the transfer of both vehicles simultaneously and settle any price difference."
+      }
+    ]
+  }
+}

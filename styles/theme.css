@@ -1,0 +1,55 @@
+:root {
+  /* Primary — the darkness */
+  --color-primary: #080808;           /* Deep matte black */
+  --color-primary-light: #121212;     /* Dark charcoal */
+  --color-primary-dark: #000000;      /* Pure black */
+
+  /* Surface — dark UI surfaces */
+  --color-surface: #1A1A1A;           /* Dark gray — card surfaces, panels */
+  --color-surface-raised: #242424;    /* Slightly lighter dark — raised elements */
+  --color-surface-overlay: rgba(8, 8, 8, 0.85);   /* Overlay panels on images */
+
+  /* Accent — Electric Blue */
+  --color-accent: #00D1FF;            /* Electric blue */
+  --color-accent-light: #4DE0FF;       /* Lighter tint of accent */
+  --color-accent-dark: #00A3C7;        /* Deeper shade of accent */
+  --color-accent-glow: rgba(0, 209, 255, 0.2);   /* Accent with opacity for glow effects */
+
+  /* Backgrounds */
+  --color-bg: #0A0A0A;                /* The main dark background — near-black */
+  --color-bg-soft: #111111;           /* Slightly lighter dark — section alternation */
+  --color-bg-card: #151515;           /* Card background — dark gray */
+  --color-bg-light: #F5F5F7;          /* The ONE light section bg — warm white/silver */
+
+  /* Text */
+  --color-text: #E5E5E5;              /* Primary text — warm white or silver */
+  --color-text-muted: #A0A0A0;        /* Secondary text — cool gray */
+  --color-text-dim: #666666;          /* Tertiary — very muted, for labels */
+  --color-text-dark: #121212;         /* Text on the light section — near-black */
+  --color-text-accent: #00D1FF;       /* Accent color on text */
+
+  /* Spec colors */
+  --color-spec-value: #FFFFFF;        /* Spec numbers — bright white */
+  --color-spec-label: #888888;        /* Spec labels — muted */
+  --color-spec-rule: rgba(255, 255, 255, 0.1);  /* Thin rule between spec rows */
+
+  /* UI */
+  --color-border: #222222;            /* Subtle dark border */
+  --color-border-accent: #00D1FF;     /* Accent-colored border */
+
+  /* Typography */
+  --font-display: 'Barlow Condensed', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+
+  /* Shape — sharp and angular */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --radius-full: 9999px;
+
+  /* Motion lines — angled cuts used as section dividers */
+  --clip-slash: polygon(0 0, 100% 0, 100% 88%, 0 100%);
+  --clip-slash-reverse: polygon(0 12%, 100% 0, 100% 100%, 0 100%);
+  --clip-notch: polygon(0 0, calc(100% - 24px) 0, 100% 24px, 100% 100%, 0 100%);
+}
